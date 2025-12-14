@@ -1,0 +1,30 @@
+# secrets
+.env
+*.env
+**/.env
+env_vars.env
+env_vars.*
+*.pem
+*.key
+*.p12
+*.crt
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# logs/data
+logs/
+storage/
+tmp/
+data/
